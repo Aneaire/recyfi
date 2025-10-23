@@ -1,17 +1,29 @@
 {
-  "name": "rectfy",
-  "version": "0.1.0",
+  "name": "recyfi",
+  "version": "1.0.0",
+  "description": "RecyFi - Plastic recycling WiFi system",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --port 9999",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start --port 9999",
+    "lint": "next lint",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "drizzle-kit": "^0.31.5",
+    "drizzle-orm": "^0.44.6",
+    "drizzle-zod": "^0.8.3",
+    "next": "16.0.0",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "next": "16.0.0"
+    "ssh2": "^1.17.0",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "typescript": "^5",
